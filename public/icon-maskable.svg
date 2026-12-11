@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="lpBgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="lpAccentM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#2563eb" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for Android maskable safe zone -->
+  <rect width="512" height="512" fill="url(#lpBgM)" />
+  <!-- Scaled to central ~72% safe area (~14% outer padding) -->
+  <g transform="translate(72, 72) scale(0.72)">
+    <rect x="102" y="136" width="276" height="194" rx="22" fill="#334155" stroke="#475569" stroke-width="6" />
+    <rect x="134" y="176" width="276" height="194" rx="22" fill="#f8fafc" />
+    <rect x="158" y="198" width="98" height="12" rx="6" fill="#2563eb" />
+    <rect x="158" y="228" width="68" height="84" rx="10" fill="#e2e8f0" />
+    <circle cx="192" cy="256" r="14" fill="#64748b" />
+    <path d="M168 302c0-14 11-24 24-24s24 10 24 24z" fill="#475569" />
+    <rect x="242" y="232" width="140" height="14" rx="5" fill="#0f172a" />
+    <rect x="242" y="260" width="110" height="12" rx="5" fill="#94a3b8" />
+    <rect x="242" y="286" width="126" height="12" rx="5" fill="#cbd5e1" />
+    <circle cx="380" cy="340" r="46" fill="url(#lpAccentM)" stroke="#f8fafc" stroke-width="8" />
+    <path d="M364 352l5-19 22-22 14 14-22 22-19 5z" fill="#ffffff" />
+  </g>
+</svg>

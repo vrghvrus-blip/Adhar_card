@@ -1,0 +1,6 @@
+{
+  "name": "LayerPatch Studio",
+  "description": "Upload any image and replace text, photos, QR codes, and masked regions directly on the canvas, with simultaneous multi-image batch processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
